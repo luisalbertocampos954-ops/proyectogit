@@ -3,7 +3,7 @@
  */
 
 package com.mycompany.proyectogit;
-
+import java.util.Scanner;
 /**
  *
  * @author Administrador
@@ -11,6 +11,12 @@ package com.mycompany.proyectogit;
 public class Proyectogit {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        Scanner ingreso= new Scanner (System.in);
+        int a, b;
+        System.out.println("Ingresa el valor de a");
+        a=ingreso.nextInt();
+        System.out.println("Ingresa el valor de b");
+        b=ingreso.nextInt();
+        System.out.println("la suma es: "+(a+b));
     }
 }
